@@ -1,0 +1,65 @@
+{
+  "success": true,
+  "identity": {
+    "company_name": "Freshworks: Uncomplicated Software",
+    "website_url": "https://www.freshworks.com",
+    "tagline": "Freshworks enterprise-grade solutions are powerful, yet easy to use, and quick to deliver results for customer service and IT teams"
+  },
+  "business_summary": {
+    "description": "Freshworks enterprise-grade solutions are powerful, yet easy to use, and quick to deliver results for customer service and IT teams",
+    "target_segments": "REQUIRES_MANUAL_REVIEW"
+  },
+  "evidence": {
+    "key_pages_detected": {
+      "about": "https://www.freshworks.com/about",
+      "products": "https://www.freshworks.com/products",
+      "careers": "https://www.freshworks.com/careers",
+      "contact": "https://www.freshworks.com/contact-us"
+    },
+    "signals_found": {
+      "has_clients": true,
+      "has_certifications": true
+    },
+    "social_links": {
+      "status": "NOT_FOUND"
+    }
+  },
+  "contact": {
+    "emails": [
+      "careers@freshworks.com",
+      "support@freshworks.com",
+      "sales@freshworks.com"
+    ],
+    "phones": [
+      "3058849246",
+      "+448081698",
+      "+18557476767",
+      "+611800861"
+    ],
+    "address": "NOT_FOUND",
+    "contact_page": "https://www.freshworks.com/contact-us"
+  },
+  "hiring": {
+    "careers_page": "https://www.freshworks.com/careers"
+  },
+  "metadata": {
+    "timestamp": "2025-12-26T14:41:33.380315+00:00",
+    "pages_crawled": [
+      "https://www.freshworks.com/contact-us",
+      "https://www.freshworks.com/careers",
+      "https://www.freshworks.com",
+      "https://www.freshworks.com/contact",
+      "https://www.freshworks.com/products",
+      "https://www.freshworks.com/solutions",
+      "https://www.freshworks.com/about",
+      "https://www.freshworks.com/services",
+      "https://www.freshworks.com/company"
+    ],
+    "total_pages": 9,
+    "duration_seconds": 54.62,
+    "errors": [
+      "Error fetching https://www.freshworks.com/about-us: 404 Client Error: Not Found for url: https://www.f",
+      "Error fetching https://www.freshworks.com/jobs: 404 Client Error: Not Found for url: https://www.f"
+    ]
+  }
+}
